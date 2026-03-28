@@ -60,4 +60,6 @@ implementing animated form feedback,
 adding API-based dynamic content and its user feedback states,
 and debugging API integration issues.
 
-A full, detailed report (tools used, benefits/challenges, learning outcomes, and how AI suggestions were reviewed and modified) is available here: docs/ai-usage-report.md
+
+
+A full and detailed report (tools used, benefits/challenges, learning outcomes, and how AI suggestions were reviewed and modified) is available here: docs/ai-usage-report.md
