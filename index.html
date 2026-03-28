@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = 'UTF-8'>
+        <title>My Portfolio Website</title>
+        <link rel="stylesheet" href="css/style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#contact-me">Contact Me</a>
+            <a href="#fun-fact">Fun Fact</a>
+
+            <button id="theme-toggle" class="nav-btn" type="button" aria-pressed="false">
+                Dark mode
+            </button>
+        </nav>
+
+
+        <header class="hero" id="top">
+            <div class="hero-text">
+                <h1><span id="greeting"></span> I'm <br><span class="accent">Belal Shebl</span></h1>
+                <p class="subtitle">A Computer Science Student</p>
+            </div>
+        </header>
+
+        <main>
+            <section id="about" class="about">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>
+                    I am Belal Shebl, a computer science student at King Fahd University for Petroleum and Minerals passionate about AI, cybersecurity, and building technology that solves real-world problems.
+                    Alongside my studies, I have led student initiatives, organized international conferences, and worked on projects ranging from web development to research-focused platforms.
+                    I enjoy combining technical skills with creativity to turn ideas into meaningful digital experiences.
+                    </p>
+                </div>
+
+                <div class="about-photo">
+                    <div class="photo-frame">
+                    <span class="photo-bg" aria-hidden="true"></span>
+                    <img src="assets/images/headshot.png" alt="My Profile Picture" loading="lazy">
+                    </div>
+                    <p class="tagline"><em>CS student building at the intersection of AI, security, and real-world impact.</em></p>
+                </div>
+            </section>
+            
+           <section id="projects">
+                <h2>Projects</h2>
+
+                <div class="project-grid">
+                    <details class="project-card">
+                        <summary>
+                            <h3>Project 1: Arabic Sign Language to Text Translation using Deep Learning</h3>
+                            <span class="project-toggle">Show details</span>
+                        </summary>
+
+                        <div class="project-content">
+                            <p>
+                                Developed an AI-based translation system that converts Arabic Sign Language gestures into written Arabic text. 
+                                The model leverages sequence-based deep learning architectures, including LSTMs and Transformers, to capture temporal motion patterns and contextual relationships between gestures. 
+                                This project focuses on improving accessibility by bridging communication gaps between the deaf community, the Arabic text-based digital systems, and people who do not know sign language.
+                            </p>
+                            <img src="assets/images/project1.jpg" alt="Project 1 screenshot" loading="lazy">
+                        </div>
+                    </details>
+
+                    <details class="project-card">
+                        <summary>
+                            <h3>Project 2: Blockchain-Based Smart Contract for Secure Supply Chain Transactions</h3>
+                            <span class="project-toggle">Show details</span>
+                        </summary>
+
+                        <div class="project-content">
+                            <p>
+                                Designed and deployed a smart contract on the Ethereum Sepolia test network to model secure and transparent supply chain transactions. 
+                                The system uses blockchain principles and cryptographic mechanisms to ensure data integrity, traceability, and trust between parties without relying on a central authority. 
+                                This project demonstrates the application of decentralized security and blockchain technology to real-world logistical workflows.
+                            </p>
+                            <img src="assets/images/project2.png" alt="Project 2 screenshot" loading="lazy">
+                        </div>
+                    </details>
+                </div>
+            </section>
+
+            <section id="achievements">
+                <h2>Achievements</h2>
+                
+                <h3>IEEE KFUPM Student Branch Chair</h3>
+                <ul>
+                    <li>Led the IEEE KFUPM Student Branch and contributed to organizing technical events, workshops, and student initiatives</li>
+                    <li>Supported engagement between students and the engineering and technology community</li>
+                    <li>Assisted in planning activities that promoted professional development and technical learning</li>
+                </ul>
+                
+                <h3>Vice Chair of HR at the Global Student Research Conference (GSR) 2025</h3>
+                <ul>
+                    <li>Led the Human Resources team for an international research conference, managing recruitment, team coordination, and internal organization. </li>
+                    <li>Played a key role in building and supporting a large volunteer team to ensure smooth execution of the event.</li>
+                    <li>Created and deployed an onboarding system for conference organizing members</li>
+                    <li>Managed and responded to other commmitee chairs' human resources needs and requests</li>
+                    <li>Named winner of the 2024/2025 Best of CASE Asia-Pacific Region Award</li>
+                </ul>
+                
+                <h3>TEDxKFUPM 2024 Organizing Team Member</h3>
+                <ul>
+                    <li>Contributed to organizing a university-level TEDx event by supporting speaker coordination and event operations</li>
+                    <li>Helped deliver a high-impact platform that brought together ideas, innovation, and a large student audience.</li>
+                    <li>Part of the Speakers Affairs Team that supported and trained the speakers</li>
+                    <li>Part of the Sponsorships Team that contacted and coordinated with event sponosors like HungerStation, KPMG, etc...</li>
+                </ul>
+            </section>
+
+            <section id="hobbies">
+                <h2>My Hobbies</h2>
+                <ul>
+                    <li>Produce short films and cinematic videos, focusing on storytelling, pacing, and visual composition</li>
+                    <li>Design digital graphics and visual assets for media, events, and online content</li>
+                    <li>Create visual effects (VFX) to enhance video projects, blending technical tools with creative direction</li>
+                </ul>
+            </section>
+
+            <section id="fun-fact">
+                <h2>Daily Fun Fact</h2>
+                <div class="api-card">
+                    <p id="fact-text">Loading a fun fact...</p>
+                    <button id="new-fact-btn" class="btn" type="button">Get another fact</button>
+                </div>
+            </section>
+
+            <section id="contact-me">
+                <h2>Contact Me</h2>
+
+                <form action="" method="POST" class="contact-form" id="contact-form" novalidate>
+                    <div class="form-row">
+                        <p>
+                            <label for="first">First Name</label>
+                            <input type="text" name="first" id="first">
+                            <small class="error-message" id="first-error"></small>
+                        </p>
+
+                        <p>
+                            <label for="last">Last Name</label>
+                            <input type="text" name="last" id="last">
+                            <small class="error-message" id="last-error"></small>
+                        </p>
+                    </div>
+
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="text" name="email" id="email">
+                        <small class="error-message" id="email-error"></small>
+                    </p>
+
+                    <p>
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" cols="50"></textarea>
+                        <small class="error-message" id="message-error"></small>
+                    </p>
+
+                    <button type="submit" class="btn">Submit</button>
+
+                    <p id="form-success" class="success-message" aria-live="polite"></p>
+                </form>
+            </section>
+
+        </main>
+        <script src="js/script.js"></script>
+    </body>
+
+
+</html>
